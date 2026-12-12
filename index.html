@@ -27,7 +27,7 @@
     <p>Vídeo animado accesible de unos tres minutos, con subtítulos, audiodescripción y transcripción.
        Ramón cree que la accesibilidad no hace falta en su oficina, hasta que un accidente le muestra lo contrario.</p>
 
-    <video id="video1" data-able-player data-lang="es"
+    <video id="video1" data-able-player data-lang="es" data-heading-level="0"
            data-transcript-div="transcripcion" data-transcript-title="Transcripción"
            preload="auto" poster="media/poster.jpg" playsinline>
       <source type="video/mp4" src="media/video_accesible_con_dialogo.mp4">
@@ -40,5 +40,25 @@
     <h2>Transcripción</h2>
     <div id="transcripcion"></div>
   </main>
+
+  <script>
+    /* Accesibilidad: la transcripción tiene barra de desplazamiento, así que su caja
+       debe poder recibir el foco con el teclado (si no, quien no usa ratón no puede
+       recorrerla). AblePlayer la crea después de cargar la página, por eso se espera a que exista. */
+    (function () {
+      var intentos = 0;
+      var temporizador = setInterval(function () {
+        var caja = document.querySelector('#transcripcion .able-transcript');
+        if (caja) {
+          caja.setAttribute('tabindex', '0');
+          caja.setAttribute('role', 'region');
+          caja.setAttribute('aria-label', 'Transcripción');
+          clearInterval(temporizador);
+        } else if (++intentos > 100) {
+          clearInterval(temporizador);
+        }
+      }, 100);
+    })();
+  </script>
 </body>
 </html>
