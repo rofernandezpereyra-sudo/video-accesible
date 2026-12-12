@@ -1,0 +1,18 @@
+Aquí van los archivos de AblePlayer (no puedo incluirlos yo).
+
+De la carpeta que descomprimiste de GitHub (la de _config.yml, build, styles, translations...)
+copiá a ESTA carpeta ("ableplayer"):
+
+  - la carpeta  build   (obligatoria)
+  - la carpeta  styles  (opcional)
+  - el archivo  LICENSE (recomendado)
+
+Todo lo demás (_config.yml, _layouts, changelog.md, eslint.config.js, Gruntfile.cjs, jest...,
+README.md, rollup.config.js, translations, tsconfig.json) son archivos para programadores
+y NO hace falta copiarlos. En la versión 5 las traducciones y los iconos ya vienen dentro de "build".
+
+Cuando termines tiene que existir este archivo:
+
+  ableplayer/build/ableplayer.min.js
+
+(si tu versión es anterior a la 5 y tiene carpetas button-icons e images, copialas también).

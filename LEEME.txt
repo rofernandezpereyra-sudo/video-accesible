@@ -1,0 +1,30 @@
+PUBLICAR EL VÍDEO CON ABLEPLAYER
+================================
+
+Contenido de esta carpeta
+  index.html                          La página con el reproductor.
+  ableplayer/                         Acá hay que copiar AblePlayer (ver ableplayer/LEEME_AQUI.txt).
+  media/video_accesible_con_dialogo.mp4   Vídeo normal (voces y sonidos).
+  media/video_accesible_completo.mp4      Vídeo con audiodescripción en el audio.
+  media/subtitulos.vtt                Subtítulos y efectos de sonido.
+  media/audiodescripcion.vtt          Audiodescripción en texto.
+  media/poster.jpg                    Imagen que se ve antes de reproducir.
+
+Pasos
+  1. Copiá AblePlayer en la carpeta "ableplayer": solo la carpeta build (y, si querés, styles y LICENSE).
+     El resto de lo que trae el ZIP de GitHub no hace falta. Ver ableplayer/LEEME_AQUI.txt.
+  2. Probalo: abrí index.html con doble clic. Si no cargan los subtítulos, es normal en algunos
+     navegadores al abrir archivos sueltos; probalo ya publicado.
+  3. Publicá toda la carpeta en un servidor web. Opciones:
+       - El espacio web de tu universidad, si lo ofrece.
+       - GitHub Pages: creás un repositorio público, subís el contenido de esta carpeta
+         (los vídeos pesan unos 19 MB cada uno y GitHub acepta hasta 25 MB por archivo desde su web),
+         y en Settings > Pages activás la publicación. La dirección queda como
+         https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+  4. Abrí esa dirección, comprobá que se ven los subtítulos y que suena la audiodescripción
+     (botón "D" del reproductor), y entregá esa dirección.
+
+Para revisar
+  - Si la audiodescripción se escucha dos veces, quitá de index.html la parte data-desc-src="..."
+    o la línea <track kind="descriptions" ...>.
+  - Los subtítulos con los textos y la audiodescripción alimentan la transcripción que aparece debajo del vídeo.
